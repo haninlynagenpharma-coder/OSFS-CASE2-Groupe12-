@@ -1,0 +1,21 @@
+# Fichiers non publiables
+INTERNAL_NOTE*
+Repartition*
+Directives*
+Plan_de_travail*
+*.pdf
+*.docx
+*.xlsx
+*.zip
+# Secrets et fichiers temporaires
+.env
+*.log
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+# Captures d’écran brutes (éléments personnels)
+Capture*
+*.rar

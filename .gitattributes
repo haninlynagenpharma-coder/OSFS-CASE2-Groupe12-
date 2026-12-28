@@ -1,0 +1,2 @@
+# Conserver les fichiers octet par octet (aucune conversion des fins de ligne)
+* -text
